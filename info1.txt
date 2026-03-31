@@ -1,0 +1,12 @@
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3NTAxOTk3OCwiaWF0IjoxNzc0OTMzNTc4LCJqdGkiOiJhODUwOGViZmU1MTk0ZGE4YWEzMDBmZmYzMmFlNTg1YSIsInVzZXJfaWQiOiIyIn0.xEiy4l_DlNqIPF4e8g1dCTdm9JiTMJfNb12i3x5tUEc",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc0OTM0MTc4LCJpYXQiOjE3NzQ5MzM1NzgsImp0aSI6Ijg5YzQ2OGRmOWFjYTRkZTI5ZTcxZTJiNDAxZTU0YmM4IiwidXNlcl9pZCI6IjIifQ.s0SmwLcQrcjCUkFwAcEUKyjtkOuREOzEq0f6ME7b91U"
+}
+
+
+{
+  "type": "product",
+  "title": "iPhone 15",
+  "description": "Brand new iPhone",
+  "price": 1200
+}
